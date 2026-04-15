@@ -16,5 +16,8 @@
 ## 4th step:  Next Stage. commit stage mean captures all codes in one place and keep it somewhere i want.  ##
 ### git commit -m " first commit 1 "
 
+## 5th step to sea who was commited the codes in the team. enter belwo command" ##
+### git log ###
+
 
 
