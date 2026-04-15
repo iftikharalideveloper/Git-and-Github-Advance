@@ -1,0 +1,14 @@
+** Git and Github **
+
+    ## First Step: enter command below. Untracked U shows ##
+    ### git init ###
+
+    ## 2nd Step : tracked the files. shows A mean Add ##
+    ### git add . ###
+
+    ## 3rd Step : check the modified files. ## 
+    ### git diff ###
+
+    ## Notes: The green indicates that the files were add and modified while the blue indicates that the files were removed and deleted. ##
+** When you add file mean enter the git add . command the code added to the stages area from changing area.
+

@@ -1,0 +1,71 @@
+Check your git version: - git --version
+current state of your repository: git status
+Your config settings:
+	Firstly you most check the git config username and useremail:  git config --list
+	git config --global user.email "your-email@example.com"
+	git config --global user.name "Your Name"
+4. check your config settings: git config --list
+5. Creating a repository:  git init, git status
+6. Stage: - tracking
+	git init
+	git add <file> <file2>
+	git add. add all files
+	git status
+7. Commit: 
+	git commit -m "commit message"
+	git status
+8. the history of your repository: git log / git log --oneline => short description of your commit
+9. check if any repository: git remote -v
+10. check your last commit: git log
+-------------------------------------------------------------------
+how to connect your window with GitHub through ssh.remote repo for your project
+1. Setup SSH Key: - 
+	ssh-keygen -t ed25519 -C "your-email@chaicode.com" .... SHA256:qjVsN7MSZSZP/pU6rAoL5xLfCyiVbYoqgYfB0pxt5ZA iftikharali.developer@gmail.com
+and Save the key.
+2. Activate the agent: - 
+	eval $(ssh-agent -s)
+3. Now configure for and copy past: - 
+	cat ~/.ssh/id_ed25519.pub    / ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILyNAqgz8K6AqNoERb+qfz9MdTexgdMy8dFfnpSuC732 iftikharali.developer@gmail.com
+4. Go to GitHub setting->new ssh key->name and ssh key past, save and test. 
+5. test: - ssh -t git@github.com
+
+now access and add the remote GitHub repository where you want
+git remote add origin git@github.com:iftikharalideveloper/Ecom1.git
+git branch -M main
+git push -u origin main
+
+echo "# Ecom1" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin git@github.com:iftikharalideveloper/Ecom1.git
+git push -u origin main
+
+how to connect your window with GitHub through HTTPs
+	1:- git config --list
+	2:- git init
+	3:- git add .
+	4:- git commit -m "firstcommit"
+	now create GitHub repository
+	5:- git remote add origin https://github.com/iftikharalideveloper/Javascript-Ecom1.git
+	6:- git push -u origin master
+
+Pull or Fetch: - 
+		git fetch origin
+		git merge origin/main  if merge not working
+		git rebase origin/master
+		git pull origin/master
+		git pull rebase origin/master
+
+Cloning of GitHub Project: -
+		Copy the repository HTTPS link
+		Make local folder in which you want to keep the project
+		open gitbash in your local directory/folder
+		type the below command with repository https link
+		git clone links ->enter
+
+
+
+
+
