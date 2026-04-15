@@ -19,5 +19,9 @@
 ## 5th step to sea who was commited the codes in the team. enter belwo command" ##
 ### git log ###
 
+## 6th step: if you want to sea username and email below command ##
+### git config user.name ###
+### git config user.email ###
+
 
 
