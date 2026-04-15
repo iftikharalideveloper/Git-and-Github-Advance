@@ -10,5 +10,11 @@
     ### git diff ###
 
     ## Notes: The green indicates that the files were add and modified while the blue indicates that the files were removed and deleted. ##
-** When you add file mean enter the git add . command the code added to the stages area from changing area.
+** When you add file mean enter the git add . command the code added to the stages area from changing area. ** 
+### the stages area is completed by the above process (git add file name) ###
+
+## 4th step:  Next Stage. commit stage mean captures all codes in one place and keep it somewhere i want.  ##
+### git commit -m " first commit 1 "
+
+
 
