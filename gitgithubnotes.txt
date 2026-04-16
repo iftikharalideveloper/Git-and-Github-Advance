@@ -29,6 +29,9 @@
 ## 8th step: to sea configuration all ##
 ### git config --global ###
 
+## to show all commit in oneline ##
+### git log --oneline ###
+
 
 
 
