@@ -32,8 +32,10 @@
 ## to show all commit in oneline ##
 ### git log --oneline ###
 
-## to reset and go back from last commit which was added mistakenly ##
+## to reset and go back from last commit which was added mistakenly but permenantly lost never reverse the code again by below command ##
 ### git reset --hard f077etc ###
+
+
 
 
 
