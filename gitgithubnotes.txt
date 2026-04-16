@@ -23,5 +23,15 @@
 ### git config user.name ###
 ### git config user.email ###
 
+## 7th step: change user name ##
+### git config user.name xyz ###
+
+## 8th step: to sea configuration all ##
+### git config --global ###
+
+
+
+
+
 
 
