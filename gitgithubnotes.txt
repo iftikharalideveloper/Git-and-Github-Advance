@@ -42,7 +42,8 @@
 ### opern github account and create a new repository ###
 
 ## git remote -v ##
-### git remote add ##
+### git remote add origin https://github.com/iftikharalideveloper/Git-and-Github-Advance.git ##
+
 
 
 
