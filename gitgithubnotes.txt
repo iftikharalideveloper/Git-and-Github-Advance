@@ -35,6 +35,9 @@
 ## to reset and go back from last commit which was added mistakenly but permenantly lost never reverse the code again by below command ##
 ### git reset --hard f077etc ###
 
+## to revert. it will keep the old commit and create the new commit also. it will revert in staging area.##
+### git revert ###
+
 
 
 
