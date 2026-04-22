@@ -41,6 +41,9 @@
 ## now we have need to keep the code in the cloud ##
 ### opern github account and create a new repository ###
 
+## git remote -v ##
+### git remote add ##
+
 
 
 
