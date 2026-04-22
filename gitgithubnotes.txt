@@ -42,8 +42,11 @@
 ### opern github account and create a new repository ###
 
 ## git remote -v ##
-### git remote add origin https://github.com/iftikharalideveloper/Git-and-Github-Advance.git ##
+### git remote add origin https://github.com/link ##
 
+## pull someonc project or code git clone and link ##
+### git clone "link" ###
+### git pull ###
 
 
 
