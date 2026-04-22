@@ -38,6 +38,9 @@
 ## to revert. it will keep the old commit and create the new commit also. it will revert in staging area.##
 ### git revert ###
 
+## now we have need to keep the code in the cloud ##
+### opern github account and create a new repository ###
+
 
 
 

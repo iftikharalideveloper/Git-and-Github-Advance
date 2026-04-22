@@ -1,0 +1,239 @@
+# Initialize Git
+git init
+
+# Add all files
+git add .
+
+# Check changes
+git diff
+
+# Commit code
+git commit -m "First commit"
+
+# Check history
+git log
+
+# One line history
+git log --oneline
+
+# Check username/email
+git config user.name
+git config user.email
+
+# Change username
+git config user.name "xyz"
+
+# Show all config
+git config --list
+
+# Reset (danger)
+git reset --hard <commit-id>
+
+# Revert (safe)
+git revert <commit-id>
+
+# Connect to GitHub
+git remote add origin <repo-link>
+git branch -M main
+git push -u origin main
+
+
+Git Brief
+
+Git & GitHub Notes (Easy English – Full Guide)
+🔹 What is Git?
+
+Git is a version control system.
+It helps you:
+
+Track changes in your code
+Go back to previous versions
+Work in a team easily
+🔹 What is GitHub?
+
+GitHub is an online platform where you store your Git projects (repositories) on the cloud.
+
+🔹 Basic Git Workflow (Simple Understanding)
+Working Area → Staging Area → Repository (Commit)
+Working Area = where you write code
+Staging Area = where you prepare files
+Repository = where code is saved permanently
+🔹 Step-by-Step Explanation
+✅ Step 1: Initialize Git
+git init
+
+👉 This command starts Git in your project folder.
+👉 Files are now untracked (shown as U).
+
+✅ Step 2: Add Files to Staging Area
+git add .
+
+👉 Adds all files to staging area
+👉 A means Added
+
+📌 Note:
+When you run this command, files move from:
+Working Area → Staging Area
+
+✅ Step 3: Check Changes
+git diff
+
+👉 Shows what changes you made
+
+📌 Colors:
+
+🟢 Green = Added / Modified code
+🔵 Blue (or red sometimes) = Deleted code
+✅ Step 4: Commit (Save Code)
+git commit -m "First commit"
+
+👉 Saves your code permanently
+👉 A commit is like a snapshot of your project
+
+✅ Step 5: Check Commit History
+git log
+
+👉 Shows:
+
+Who made the commit
+When it was made
+Commit ID
+✅ Step 6: Check Username & Email
+git config user.name
+git config user.email
+✅ Step 7: Change Username
+git config user.name "xyz"
+✅ Step 8: Show All Configuration
+git config --list
+✅ Show Commits in One Line
+git log --oneline
+
+👉 Short and clean commit history
+
+⚠️ Reset (Dangerous Command)
+git reset --hard f077etc
+
+👉 Goes back to a specific commit
+👉 ❌ Deletes all changes permanently
+👉 Cannot be undone
+
+🔁 Revert (Safe Way)
+git revert <commit-id>
+
+👉 Keeps old commit
+👉 Creates a new commit to undo changes
+👉 Safe to use in teams
+
+☁️ Push Code to GitHub
+Steps:
+Open GitHub
+Create a new repository
+Connect your project with GitHub:
+git remote add origin <repo-link>
+git branch -M main
+git push -u origin main
+💻 Command Line Guide (Step-by-Step Only Commands)
+# Initialize Git
+git init
+
+# Add all files
+git add .
+
+# Check changes
+git diff
+
+# Commit code
+git commit -m "First commit"
+
+# Check history
+git log
+
+# One line history
+git log --oneline
+
+# Check username/email
+git config user.name
+git config user.email
+
+# Change username
+git config user.name "xyz"
+
+# Show all config
+git config --list
+
+# Reset (danger)
+git reset --hard <commit-id>
+
+# Revert (safe)
+git revert <commit-id>
+
+# Connect to GitHub
+git remote add origin <repo-link>
+git branch -M main
+git push -u origin main
+📗 Git & GitHub Notes (Urdu – Asaan Lafzon Mein)
+🔹 Git kya hai?
+
+Git ek system hai jo:
+
+Code ki history save karta hai
+Changes track karta hai
+Team work easy banata hai
+🔹 GitHub kya hai?
+
+GitHub ek website hai jahan aap apna code online save karte ho.
+
+🔹 Workflow
+Working Area → Staging Area → Commit
+🔹 Steps
+✅ Step 1:
+git init
+
+👉 Project mein Git start karta hai
+👉 Files abhi untracked hoti hain
+
+✅ Step 2:
+git add .
+
+👉 Files staging area mein chali jati hain
+👉 A ka matlab Add
+
+✅ Step 3:
+git diff
+
+👉 Changes show karta hai
+
+🟢 Green = naya ya modified code
+🔵/🔴 = delete hua code
+✅ Step 4:
+git commit -m "First commit"
+
+👉 Code permanently save ho jata hai
+
+✅ Step 5:
+git log
+
+👉 Commit history dikhata hai
+
+✅ Step 6:
+git config user.name
+git config user.email
+✅ Step 7:
+git config user.name "xyz"
+✅ Step 8:
+git config --list
+⚠️ Reset
+git reset --hard <commit-id>
+
+👉 ❌ Code permanently delete ho jata hai
+
+🔁 Revert
+git revert <commit-id>
+
+👉 Safe hai
+👉 Naya commit bana ke change undo karta hai
+
+☁️ GitHub par code bhejna
+git remote add origin <repo-link>
+git branch -M main
+git push -u origin main
